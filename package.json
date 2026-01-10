@@ -1,0 +1,68 @@
+{
+  "name": "@clevergy/gcloud-env-secrets",
+  "version": "0.1.0",
+  "description": "Utility to generate .env files from a template by retrieving and inserting secrets from Google Cloud Secret Manager",
+  "keywords": [
+    "gcloud",
+    "google-cloud",
+    "secret-manager",
+    "secrets",
+    "env",
+    "environment",
+    "cli",
+    "template",
+    "gcp",
+    "google-cloud-platform"
+  ],
+  "author": "Clevergy (https://clever.gy)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "bin": {
+    "gcloud-env-secrets": "./dist/index.cjs"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clevergy/gcloud-env-secrets.git"
+  },
+  "bugs": {
+    "url": "https://github.com/clevergy/gcloud-env-secrets/issues"
+  },
+  "homepage": "https://github.com/clevergy/gcloud-env-secrets#readme",
+  "scripts": {
+    "lint": "tsc",
+    "start": "tsx src/index.ts",
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "tsup": {
+    "entry": [
+      "src/index.ts"
+    ],
+    "splitting": false,
+    "sourcemap": false,
+    "format": "cjs",
+    "clean": true,
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "dependencies": {
+    "@google-cloud/secret-manager": "6.1.1",
+    "boxen": "8.0.1",
+    "chalk": "5.3.0",
+    "inquirer": "13.1.0"
+  },
+  "devDependencies": {
+    "tsup": "8.4.0",
+    "tsx": "4.16.2",
+    "typescript": "latest"
+  }
+}
