@@ -40,7 +40,8 @@
     "lint": "tsc",
     "start": "tsx src/index.ts",
     "build": "tsup",
-    "prepublishOnly": "npm run build"
+    "prepare": "yarn build",
+    "prepublishOnly": "yarn build"
   },
   "tsup": {
     "entry": [
@@ -61,8 +62,8 @@
     "inquirer": "13.1.0"
   },
   "devDependencies": {
-    "tsup": "8.4.0",
     "tsx": "4.16.2",
+    "tsup": "8.4.0",
     "typescript": "latest"
   }
 }
