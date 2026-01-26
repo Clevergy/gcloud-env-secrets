@@ -1,6 +1,6 @@
 {
   "name": "@clevergy/gcloud-env-secrets",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Utility to generate .env files from a template by retrieving and inserting secrets from Google Cloud Secret Manager",
   "keywords": [
     "gcloud",
