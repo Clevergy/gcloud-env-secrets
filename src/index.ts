@@ -18,7 +18,7 @@ if (!gcpProjectName || !envFileTemplatePath || !envFileOutputPath) {
     'Error: gcpProjectName, envFileTemplatePath and envFileOutputPath are required',
   );
   console.error(
-    'Usage: yarn start <gcpProjectName> <envFileTemplatePath> <envFileOutputPath>',
+    'Usage: gcloud-env-secrets <gcpProjectName> <envFileTemplatePath> <envFileOutputPath>',
   );
   process.exit(1);
 }
