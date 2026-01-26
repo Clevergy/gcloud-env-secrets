@@ -39,9 +39,9 @@
   "scripts": {
     "lint": "tsc",
     "start": "tsx src/index.ts",
-    "build": "tsup",
-    "prepare": "yarn build",
-    "prepublishOnly": "yarn build"
+    "build": "npx tsup",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
   },
   "tsup": {
     "entry": [
