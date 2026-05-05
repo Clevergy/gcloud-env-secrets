@@ -1,10 +1,10 @@
-# @clevergy/gcloud-env-secrets
+# @clever.gy/gcloud-env-secrets
 
 CLI tool to retrieve secrets from Google Cloud Secret Manager and generate `.env` files based on templates.
 
 ## 📋 Description
 
-`@clevergy/gcloud-env-secrets` is a command-line tool that generates environment files (`.env`) by replacing placeholders in a template with actual values retrieved from Google Cloud Secret Manager.
+`@clever.gy/gcloud-env-secrets` is a command-line tool that generates environment files (`.env`) by replacing placeholders in a template with actual values retrieved from Google Cloud Secret Manager.
 
 ## ✨ Features
 
@@ -16,13 +16,13 @@ CLI tool to retrieve secrets from Google Cloud Secret Manager and generate `.env
 ## 📦 Installation
 
 ```bash
-npm install -g @clevergy/gcloud-env-secrets
+npm install -g @clever.gy/gcloud-env-secrets
 ```
 
 Or install locally in a project:
 
 ```bash
-npm install --save-dev @clevergy/gcloud-env-secrets
+npm install --save-dev @clever.gy/gcloud-env-secrets
 ```
 
 ## 🔧 Prerequisites
